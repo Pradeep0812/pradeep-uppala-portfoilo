@@ -122,17 +122,13 @@ section:not(.hero){border-top:1px solid var(--border)}
 .sgi1{background:rgba(124,58,237,.2)}.sgi2{background:rgba(13,148,136,.2)}.sgi3{background:rgba(219,39,119,.2)}.sgi4{background:rgba(217,119,6,.2)}.sgi5{background:rgba(37,99,235,.2)}
 .sg-title{font-size:15px;font-weight:700;color:var(--text)}
 .sg-sub{font-size:12px;color:var(--muted2);margin-top:2px}
-.skill-item{margin-bottom:.9rem}
-.skill-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:.35rem}
-.skill-name-label{font-size:13px;font-weight:500;color:var(--text)}
-.skill-pct{font-size:11px;font-weight:700;color:var(--muted2)}
-.skill-bar{height:5px;background:rgba(255,255,255,.08);border-radius:10px;overflow:hidden}
-.skill-fill{height:100%;border-radius:10px;transition:width 1s ease}
-.fill-purple{background:linear-gradient(90deg,#7c3aed,#a78bfa)}
-.fill-teal{background:linear-gradient(90deg,#0d9488,#2dd4bf)}
-.fill-pink{background:linear-gradient(90deg,#db2777,#f472b6)}
-.fill-amber{background:linear-gradient(90deg,#d97706,#fbbf24)}
-.fill-blue{background:linear-gradient(90deg,#2563eb,#60a5fa)}
+.skill-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.skill-tag{font-size:13px;font-weight:500;padding:6px 13px;border-radius:10px;background:rgba(255,255,255,.05);color:var(--text);border:1px solid var(--border);transition:border-color .2s,background .2s}
+.sg1 .skill-tag:hover{border-color:rgba(167,139,250,.4);background:rgba(124,58,237,.12)}
+.sg2 .skill-tag:hover{border-color:rgba(45,212,191,.4);background:rgba(13,148,136,.12)}
+.sg3 .skill-tag:hover{border-color:rgba(244,114,182,.4);background:rgba(219,39,119,.12)}
+.sg4 .skill-tag:hover{border-color:rgba(251,191,36,.4);background:rgba(217,119,6,.12)}
+.sg5 .skill-tag:hover{border-color:rgba(96,165,250,.4);background:rgba(37,99,235,.12)}
 
 /* PROJECTS */
 .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
@@ -345,33 +341,43 @@ footer{border-top:1px solid var(--border);padding:2rem 3rem 5rem;display:flex;ju
   <div class="skills-wrapper">
     <div class="skill-group sg1">
       <div class="skill-group-header"><div class="sg-icon sgi1">🐍</div><div><div class="sg-title">Programming</div><div class="sg-sub">Scripting &amp; Analysis</div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Python (Pandas, NumPy)</span><span class="skill-pct">Intermediate</span></div><div class="skill-bar"><div class="skill-fill fill-purple" style="width:72%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">SQL</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-purple" style="width:85%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Matplotlib</span><span class="skill-pct">Intermediate</span></div><div class="skill-bar"><div class="skill-fill fill-purple" style="width:65%"></div></div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">Python (Pandas, NumPy)</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">Matplotlib</span>
+      </div>
     </div>
     <div class="skill-group sg2">
       <div class="skill-group-header"><div class="sg-icon sgi2">📊</div><div><div class="sg-title">Data Visualisation</div><div class="sg-sub">Dashboards &amp; BI</div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Power BI</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-teal" style="width:88%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">DAX &amp; Power Query</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-teal" style="width:82%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Tableau</span><span class="skill-pct">Intermediate</span></div><div class="skill-bar"><div class="skill-fill fill-teal" style="width:68%"></div></div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">Power BI</span>
+        <span class="skill-tag">DAX &amp; Power Query</span>
+        <span class="skill-tag">Tableau</span>
+      </div>
     </div>
     <div class="skill-group sg3">
       <div class="skill-group-header"><div class="sg-icon sgi3">🗄</div><div><div class="sg-title">Databases</div><div class="sg-sub">Querying &amp; Modeling</div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">MySQL</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-pink" style="width:83%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">SSMS / SQL Server</span><span class="skill-pct">Intermediate</span></div><div class="skill-bar"><div class="skill-fill fill-pink" style="width:70%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Star Schema Modeling</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-pink" style="width:80%"></div></div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">SSMS / SQL Server</span>
+        <span class="skill-tag">Star Schema Modeling</span>
+      </div>
     </div>
     <div class="skill-group sg4">
       <div class="skill-group-header"><div class="sg-icon sgi4">🔍</div><div><div class="sg-title">Analytics</div><div class="sg-sub">Core Competencies</div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">EDA &amp; Data Cleaning</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-amber" style="width:87%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">KPI Dashboard Design</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-amber" style="width:85%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">MIS Reporting</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-amber" style="width:80%"></div></div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">EDA &amp; Data Cleaning</span>
+        <span class="skill-tag">KPI Dashboard Design</span>
+        <span class="skill-tag">MIS Reporting</span>
+      </div>
     </div>
     <div class="skill-group sg5">
       <div class="skill-group-header"><div class="sg-icon sgi5">📁</div><div><div class="sg-title">Spreadsheets &amp; Soft Skills</div><div class="sg-sub">Tools &amp; Collaboration</div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">MS Excel (Pivot, VLOOKUP)</span><span class="skill-pct">Advanced</span></div><div class="skill-bar"><div class="skill-fill fill-blue" style="width:85%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Stakeholder Communication</span><span class="skill-pct">Strong</span></div><div class="skill-bar"><div class="skill-fill fill-blue" style="width:78%"></div></div></div>
-      <div class="skill-item"><div class="skill-row"><span class="skill-name-label">Cross-Team Collaboration</span><span class="skill-pct">Strong</span></div><div class="skill-bar"><div class="skill-fill fill-blue" style="width:80%"></div></div></div>
+      <div class="skill-tags">
+        <span class="skill-tag">MS Excel (Pivot, VLOOKUP)</span>
+        <span class="skill-tag">Stakeholder Communication</span>
+        <span class="skill-tag">Cross-Team Collaboration</span>
+      </div>
     </div>
   </div>
 </section>
