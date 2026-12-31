@@ -169,7 +169,7 @@ section:not(.hero){border-top:1px solid var(--border)}
 /* CONTACT */
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
 .contact-sub{font-size:15px;color:var(--muted);line-height:1.8;margin-bottom:2rem;max-width:620px}
-.contact-links{display:flex;flex-direction:column;gap:.75rem}
+.contact-links{display:flex;flex-direction:column;justify-content:space-between;gap:.75rem;height:100%}
 .clink{display:flex;align-items:center;gap:1rem;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.4rem;text-decoration:none;color:var(--text);font-size:14px;font-weight:500;transition:border-color .2s,background .2s,transform .2s}
 .clink:hover{transform:translateX(4px)}
 .cl-email:hover,.cl-linkedin:hover,.cl-phone:hover,.cl-github:hover{border-color:rgba(96,165,250,.4);background:rgba(37,99,235,.08)}
@@ -178,7 +178,7 @@ section:not(.hero){border-top:1px solid var(--border)}
 .clink-label{font-size:11px;color:var(--muted2);margin-left:auto;letter-spacing:.05em;text-transform:uppercase}
 .contact-card{background:var(--card2);border:1px solid var(--border);border-radius:20px;padding:2.5rem;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
 .contact-card::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(37,99,235,.14),transparent 60%);pointer-events:none}
-.avail-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(16,185,129,.12);border:1px solid rgba(52,211,153,.28);color:#34d399;padding:6px 14px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:1.5rem}
+.avail-badge{display:inline-flex;align-items:center;align-self:flex-start;gap:8px;background:rgba(16,185,129,.12);border:1px solid rgba(52,211,153,.28);color:#34d399;padding:6px 14px;border-radius:50px;font-size:12px;font-weight:600;margin-bottom:1.5rem}
 .avail-dot-sm{width:7px;height:7px;border-radius:50%;background:#10b981;animation:pulse2 2s infinite}
 .tagline{font-size:1.5rem;font-weight:700;line-height:1.4;margin-bottom:1rem}
 .tagline-grad{color:#60a5fa}
